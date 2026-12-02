@@ -928,3 +928,28 @@ html.inspecting, .inspecting body { overflow-x: clip; }
 .seen__note { font-size: 0.85rem; }
 .seen__frame iframe { width: min(400px, 100%); height: 620px; border: 0; border-radius: 16px; background: #fff; display: block; }
 @media (max-width: 860px) { .seen { grid-template-columns: 1fr; } .seen__frame iframe { width: 100%; } }
+
+/* What I can do for you */
+.offer { margin-top: 2rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; list-style: none; padding: 0; }
+.offer li { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 1.4rem; box-shadow: var(--card-shadow); }
+.offer h3 { font-size: 1.15rem; letter-spacing: -0.01em; }
+.offer p { margin-top: 0.45rem; color: var(--graphite); font-size: 0.98rem; line-height: 1.55; }
+.offer__cta { margin-top: 1.6rem; }
+@media (max-width: 52rem) { .offer { grid-template-columns: minmax(0, 1fr); } }
+
+/* LinkedIn card */
+.li { display: block; max-width: 44rem; margin: 2rem auto; border-radius: var(--radius); overflow: hidden; background: var(--surface); color: var(--ink); text-decoration: none; text-align: left; box-shadow: var(--card-shadow); transition: transform 0.2s ease; }
+.li:hover { transform: translateY(-3px); }
+.li__banner { display: block; width: 100%; height: auto; }
+.li__body { display: flex; align-items: center; gap: 1.1rem; padding: 0 clamp(1rem, 3vw, 1.5rem) 1.2rem; }
+.li__photo { width: clamp(4.5rem, 12vw, 6.5rem); height: clamp(4.5rem, 12vw, 6.5rem); border-radius: 50%; object-fit: cover; border: 4px solid var(--surface); margin-top: calc(clamp(4.5rem, 12vw, 6.5rem) / -2); flex: none; background: var(--surface); }
+.li__text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.15rem; padding-top: 0.9rem; }
+.li__text strong { font-size: 1.15rem; line-height: 1.2; }
+.li__text span { color: var(--graphite); font-size: 0.92rem; line-height: 1.4; }
+.li__cta { flex: none; margin-top: 0.9rem; }
+@media (max-width: 640px) {
+  .li__body { flex-wrap: wrap; padding-top: 1rem; }
+  .li__photo { margin-top: 0; width: 4.5rem; height: 4.5rem; }
+  .li__text { flex-basis: 100%; padding-top: 0; }
+  .li__cta { width: 100%; margin-top: 0.5rem; text-align: center; justify-content: center; }
+}
