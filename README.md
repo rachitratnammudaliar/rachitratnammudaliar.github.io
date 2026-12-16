@@ -10,7 +10,7 @@ The personal website and portfolio of **Rachit Ratnam Mudaliar**, a Software Sys
 - **Journey**: my path from Birsinghpur Pali, Madhya Pradesh, India, to Kaunas, Lithuania, plotted on a map from real coordinates
 - **Education**: Kauno Kolegija and my earlier schools
 - **Beyond the screen**: faith, discipline, community and starting over
-- **Contact**: email, a downloadable contact card, LinkedIn, GitHub, Instagram and Facebook
+- **Contact**: email, a downloadable contact card, LinkedIn and GitHub
 
 ## How it's built
 
