@@ -953,3 +953,16 @@ html.inspecting, .inspecting body { overflow-x: clip; }
   .li__text { flex-basis: 100%; padding-top: 0; }
   .li__cta { width: 100%; margin-top: 0.5rem; text-align: center; justify-content: center; }
 }
+
+/* Featured: Kauno Kolegija photoshoot, 2026 first semester */
+.featured__lead { margin-top: 1rem; max-width: 60ch; }
+.featured__grid { margin-top: 2rem; display: grid; gap: 1rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.featured__item { margin: 0; border-radius: 1.25rem; overflow: hidden; background: var(--surface); border: 1px solid var(--rule); }
+.featured__item:first-child { grid-column: 1 / -1; }
+.featured__item img { display: block; width: 100%; height: auto; aspect-ratio: auto; }
+.featured__item:not(:first-child) img { aspect-ratio: 4 / 3; object-fit: cover; object-position: center 30%; }
+.featured__item--low img { object-position: center 88% !important; }
+.featured__item figcaption { padding: 0.75rem 1rem; font-size: 0.9rem; }
+.featured__credit { margin-top: 0.5rem; font-size: 0.8rem; opacity: 0.7; }
+@media (max-width: 900px) { .featured__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .featured__item:last-child { grid-column: 1 / -1; } }
+@media (max-width: 640px) { .featured__grid { grid-template-columns: 1fr; } .featured__item:last-child { grid-column: auto; } }
